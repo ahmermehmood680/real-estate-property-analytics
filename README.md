@@ -101,4 +101,3 @@ schema and data are in place.
 ---
 
 **Author:** Ahmer Mehmood
-**GitHub:** [ahmermehmood0007](https://github.com/ahmermehmood0007)
